@@ -12,7 +12,7 @@ export default function Slide05ThingsILove({ partnerName, onNext }) {
       <div className="pt-4 flex justify-center">
         <button
           onClick={onNext}
-          className="group px-7 py-3.5 rounded-full bg-amber-400 hover:bg-amber-300 text-amber-950 font-bold text-base shadow-lg transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
+          className="group px-7 py-3.5 rounded-full bg-gradient-to-r from-pink-500 to-rose-400 hover:from-pink-400 hover:to-rose-300 text-white font-bold text-base shadow-lg transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
         >
           <span>Lanjut ke Love Letter ✉️</span>
           <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

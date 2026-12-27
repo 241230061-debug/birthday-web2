@@ -22,14 +22,12 @@ export default function App() {
   const [currentSlide, setCurrentSlide] = useState(1);
   const [partnerName, setPartnerName] = useState('Sayangku');
   const [senderName, setSenderName] = useState('Pasanganmu');
-  const [customWish, setCustomWish] = useState(
-    'Semoga di usia yang baru ini, kamu senantiasa diberikan kesehatan, kebahagiaan tak terhingga, dan semua impian manismu menjadi kenyataan. Aku akan selalu ada mendukung setiap langkahmu.'
-  );
+  const [customWish, setCustomWish] = useState('');
   const [letterContent, setLetterContent] = useState('');
   const [isPlayingMusic, setIsPlayingMusic] = useState(false);
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false);
-  const [audioUrl, setAudioUrl] = useState('/assets/keepyoursafe.mp3');
+  const [audioUrl, setAudioUrl] = useState('/assets/The Beatles - Here, There and Everywhere.mp3');
 
   const handleUnlock = () => {
     setIsLocked(false);
@@ -41,7 +39,7 @@ export default function App() {
     sessionStorage.removeItem('birthday_pin_unlocked');
   };
 
-  // Handle ambient background music toggle for keepyoursafe - Yahya
+  // Handle ambient background music toggle for The Beatles - Here, There and Everywhere
   useEffect(() => {
     if (isPlayingMusic && !isLocked) {
       romanticAudio.play();
@@ -77,7 +75,7 @@ export default function App() {
   return (
     <>
       {isLocked && <PinLockScreen onUnlock={handleUnlock} />}
-      <div className={`min-h-screen font-sans-clean transition-colors duration-300 ${isDarkMode ? 'dark bg-amber-950 text-amber-100' : 'bg-amber-50 text-amber-950'}`}>
+      <div className={`min-h-screen font-sans-clean transition-colors duration-300 ${isDarkMode ? 'dark bg-pink-950 text-pink-100' : 'bg-pink-50 text-pink-950'}`}>
         <div className="min-h-screen flex flex-col justify-between relative overflow-x-hidden">
           
           {/* Top Header */}
@@ -93,15 +91,15 @@ export default function App() {
 
 
         {/* Slide Progress Navigation Bar */}
-        <div className="bg-amber-200/50 dark:bg-amber-900/40 border-b border-amber-300/50 dark:border-amber-800 py-3 px-4 sticky top-[61px] z-40 backdrop-blur-md">
+        <div className="bg-pink-200/60 dark:bg-pink-900/40 border-b border-pink-300/60 dark:border-pink-800 py-3 px-4 sticky top-[61px] z-40 backdrop-blur-md">
           <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
             
             {/* Current Slide Badge */}
             <div className="flex items-center gap-2">
-              <span className="px-3 py-1 rounded-full bg-amber-400 text-amber-950 font-bold text-xs uppercase tracking-wider shadow-sm">
+              <span className="px-3 py-1 rounded-full bg-pink-500 text-white font-bold text-xs uppercase tracking-wider shadow-sm">
                 Slide 0{currentSlide} / 08
               </span>
-              <span className="font-serif-heading text-sm font-bold text-amber-900 dark:text-amber-200">
+              <span className="font-serif-heading text-sm font-bold text-pink-900 dark:text-pink-200">
                 {slidesInfo[currentSlide - 1].name}
               </span>
             </div>
@@ -114,8 +112,8 @@ export default function App() {
                   onClick={() => goToSlide(slide.number)}
                   className={`px-2.5 py-1 rounded-full text-xs font-bold transition-all ${
                     currentSlide === slide.number
-                      ? 'bg-amber-400 text-amber-950 scale-105 shadow-sm'
-                      : 'bg-amber-100 dark:bg-amber-950/80 text-amber-800 dark:text-amber-300 hover:bg-amber-300'
+                      ? 'bg-pink-500 text-white scale-105 shadow-sm'
+                      : 'bg-pink-100 dark:bg-pink-950/80 text-pink-800 dark:text-pink-300 hover:bg-pink-300'
                   }`}
                   title={slide.name}
                 >
@@ -163,7 +161,7 @@ export default function App() {
         </main>
 
         {/* Bottom Slide Controller Footer */}
-        <footer className="sticky bottom-0 z-40 bg-amber-100/90 dark:bg-amber-950/90 border-t border-amber-300/60 dark:border-amber-800 py-3 px-4 backdrop-blur-md">
+        <footer className="sticky bottom-0 z-40 bg-pink-100/90 dark:bg-pink-950/90 border-t border-pink-300/60 dark:border-pink-800 py-3 px-4 backdrop-blur-md">
           <div className="max-w-4xl mx-auto flex items-center justify-between gap-4">
             
             {/* Prev Button */}
@@ -172,8 +170,8 @@ export default function App() {
               disabled={currentSlide === 1}
               className={`flex items-center gap-1.5 px-4 py-2 rounded-full font-bold text-xs sm:text-sm transition-all ${
                 currentSlide === 1
-                  ? 'opacity-40 cursor-not-allowed text-amber-700 dark:text-amber-500'
-                  : 'bg-amber-200 dark:bg-amber-900 hover:bg-amber-300 text-amber-900 dark:text-amber-100 shadow-sm'
+                  ? 'opacity-40 cursor-not-allowed text-pink-700 dark:text-pink-500'
+                  : 'bg-pink-200 dark:bg-pink-900 hover:bg-pink-300 text-pink-900 dark:text-pink-100 shadow-sm'
               }`}
             >
               <ChevronLeft className="w-4 h-4" />
@@ -188,8 +186,8 @@ export default function App() {
                   onClick={() => goToSlide(num)}
                   className={`cursor-pointer transition-all rounded-full ${
                     currentSlide === num
-                      ? 'w-6 sm:w-8 h-2.5 bg-amber-400'
-                      : 'w-2.5 h-2.5 bg-amber-300 dark:bg-amber-800 hover:bg-amber-400'
+                      ? 'w-6 sm:w-8 h-2.5 bg-pink-500'
+                      : 'w-2.5 h-2.5 bg-pink-300 dark:bg-pink-800 hover:bg-pink-400'
                   }`}
                 ></div>
               ))}
@@ -201,8 +199,8 @@ export default function App() {
               disabled={currentSlide === 8}
               className={`flex items-center gap-1.5 px-5 py-2 rounded-full font-bold text-xs sm:text-sm transition-all ${
                 currentSlide === 8
-                  ? 'opacity-40 cursor-not-allowed text-amber-700 dark:text-amber-500'
-                  : 'bg-amber-400 hover:bg-amber-300 text-amber-950 shadow-md hover:scale-105'
+                  ? 'opacity-40 cursor-not-allowed text-pink-700 dark:text-pink-500'
+                  : 'bg-pink-500 hover:bg-pink-400 text-white shadow-md hover:scale-105'
               }`}
             >
               <span>Lanjut</span>

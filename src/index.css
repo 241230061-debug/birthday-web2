@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   :root {
@@ -32,40 +33,49 @@
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #fef3c7;
+  background: #fce7f3;
 }
 ::-webkit-scrollbar-thumb {
-  background: #f59e0b;
+  background: #ec4899;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #d97706;
+  background: #db2777;
 }
 
-/* Yellow Sunshine Aesthetic Custom Glassmorphism & Animations */
-.glass-amber {
-  background: rgba(255, 251, 235, 0.85);
+/* Pink Aesthetic Custom Glassmorphism & Animations */
+.glass-pink {
+  background: rgba(253, 242, 248, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(254, 240, 138, 0.6);
+  border: 1px solid rgba(251, 207, 232, 0.7);
 }
 
-.glass-dark-amber {
-  background: rgba(30, 27, 21, 0.85);
+.glass-dark-pink {
+  background: rgba(45, 16, 32, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(217, 119, 6, 0.3);
+  border: 1px solid rgba(219, 39, 119, 0.35);
 }
 
-.yellow-glow {
-  box-shadow: 0 0 30px rgba(250, 204, 21, 0.4);
+.pink-glow {
+  box-shadow: 0 0 30px rgba(244, 114, 182, 0.45);
 }
 
-.yellow-glow-lg {
-  box-shadow: 0 0 50px rgba(245, 158, 11, 0.5);
+.pink-glow-lg {
+  box-shadow: 0 0 50px rgba(236, 72, 153, 0.55);
 }
 
 /* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.35s ease-out;
+}
+
 @keyframes floatSlow {
   0%, 100% { transform: translateY(0px) rotate(0deg); }
   50% { transform: translateY(-15px) rotate(3deg); }
@@ -77,8 +87,8 @@
 }
 
 @keyframes pulseFlame {
-  0%, 100% { transform: scale(1) rotate(-1deg); filter: drop-shadow(0 0 8px #f59e0b); }
-  50% { transform: scale(1.15) rotate(2deg); filter: drop-shadow(0 0 15px #facc15); }
+  0%, 100% { transform: scale(1) rotate(-1deg); filter: drop-shadow(0 0 8px #ec4899); }
+  50% { transform: scale(1.15) rotate(2deg); filter: drop-shadow(0 0 15px #f472b6); }
 }
 
 @keyframes sparkle {

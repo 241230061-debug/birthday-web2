@@ -32,7 +32,7 @@ export default function PhotoMemories({ customPhotos }) {
     {
       id: 4,
       url: '/assets/foto4.jpg',
-      caption: 'Selfie Gemoy Bareng Kamu ✌️',
+      caption: 'Pose Gemoy di Gereja bareng kamu',
       date: 'Hari Spesial',
       rotation: 'rotate-2',
       objectPosition: 'object-center'
@@ -40,8 +40,8 @@ export default function PhotoMemories({ customPhotos }) {
     {
       id: 5,
       url: '/assets/foto5.jpg',
-      caption: 'Couple Maroon Favorit 💕',
-      date: 'Momen Berdua',
+      caption: 'DUO KBMDA',
+      date: 'Tampil Pertama',
       rotation: '-rotate-2',
       objectPosition: 'object-[50%_40%]'
     }

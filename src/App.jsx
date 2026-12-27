@@ -22,9 +22,7 @@ export default function App() {
   const [currentSlide, setCurrentSlide] = useState(1);
   const [partnerName, setPartnerName] = useState('Sayangku');
   const [senderName, setSenderName] = useState('Pasanganmu');
-  const [customWish, setCustomWish] = useState(
-    'Semoga di usia yang baru ini, kamu senantiasa diberikan kesehatan, kebahagiaan tak terhingga, dan semua impian manismu menjadi kenyataan. Aku akan selalu ada mendukung setiap langkahmu.'
-  );
+  const [customWish, setCustomWish] = useState('');
   const [letterContent, setLetterContent] = useState('');
   const [isPlayingMusic, setIsPlayingMusic] = useState(false);
   const [isDarkMode, setIsDarkMode] = useState(false);

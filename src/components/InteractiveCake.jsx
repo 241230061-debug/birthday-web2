@@ -79,14 +79,14 @@ export default function InteractiveCake({ partnerName, customWish }) {
 
             {/* Dynamic Cake / Menatap Image */}
             <img
-              src={candlesLit ? "/assets/cake.jpg" : "/assets/menatap.jpg"}
+              src={candlesLit ? "/assets/cake.jpeg" : "/assets/menatap.jpeg"}
               alt={candlesLit ? "Pink Birthday Cake" : "Menatap Foto Special"}
               onError={(e) => {
                 // Fallback to alternative format if needed
                 if (candlesLit) {
                   e.target.src = "/assets/cake.png";
                 } else {
-                  e.target.src = "/assets/mentap.jpg";
+                  e.target.src = "/assets/menatap.jpeg";
                 }
               }}
               className="w-56 h-56 sm:w-64 sm:h-64 object-cover rounded-2xl drop-shadow-2xl transition-all duration-500 group-hover:scale-105 border-4 border-pink-300 dark:border-pink-600 shadow-pink-300/40"
@@ -133,7 +133,7 @@ export default function InteractiveCake({ partnerName, customWish }) {
             </h3>
 
             <p className="font-handwriting text-2xl sm:text-3xl font-bold leading-relaxed text-pink-900 dark:text-pink-100">
-              "{customWish || `Semoga di usia yang baru ini, kamu senantiasa diberikan kesehatan, kebahagiaan tak terhingga, dan semua impian manismu menjadi kenyataan. Aku akan selalu ada mendukung setiap langkahmu, ${partnerName || 'sayang'}.`}"
+              "{customWish || `Semoga di usia yang baru ini, kamu senantiasa diberikan kesehatan, kebahagiaan tak terhingga, dan semua impian manismu menjadi kenyataan. Aku akan selalu ada mendukung setiap langkahmu Tuhan Yesus Memberkatimu selalu  ${partnerName || 'sayang'}.`}"
             </p>
 
             <div className="pt-2 flex items-center justify-center gap-1.5 text-xs font-bold uppercase tracking-wider text-pink-800 dark:text-pink-300">

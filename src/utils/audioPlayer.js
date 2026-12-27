@@ -1,4 +1,4 @@
-// Audio player manager for "keepyoursafe - Yahya"
+// Audio player manager for "Here, There and Everywhere - The Beatles"
 
 import { romanticSynth } from './romanticMusic';
 
@@ -6,7 +6,7 @@ class RomanticAudioPlayer {
   constructor() {
     this.audio = null;
     // Primary sources to try
-    this.sources = ['/assets/keepyousafe.mp3', '/assets/keepyoursafe.mp3'];
+    this.sources = [encodeURI('/assets/The Beatles - Here, There and Everywhere.mp3')];
     this.currentSourceIdx = 0;
     this.isPlaying = false;
   }

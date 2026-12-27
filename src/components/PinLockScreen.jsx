@@ -9,7 +9,7 @@ export default function PinLockScreen({ onUnlock }) {
   const [errorMessage, setErrorMessage] = useState('');
   const [showHint, setShowHint] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
-  const CORRECT_PIN = '100523';
+  const CORRECT_PIN = '040926';
 
   const handleKeyPress = (num) => {
     soundFX.playPop();
@@ -48,7 +48,7 @@ export default function PinLockScreen({ onUnlock }) {
         particleCount: 120,
         spread: 80,
         origin: { y: 0.6 },
-        colors: ['#FBBF24', '#FACC15', '#F59E0B', '#F43F5E', '#FFFFFF']
+        colors: ['#EC4899', '#F472B6', '#FB7185', '#F43F5E', '#FBCFE8', '#FFFFFF']
       });
       setTimeout(() => {
         onUnlock();
@@ -80,17 +80,17 @@ export default function PinLockScreen({ onUnlock }) {
   }, [pin, isSuccess, error]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-amber-950/85 backdrop-blur-xl p-4 animate-fadeIn">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-pink-950/85 backdrop-blur-xl p-4 animate-fadeIn">
       {/* Ambient background decorative light glow & floating hearts */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-1/4 left-1/3 w-80 h-80 bg-rose-500/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-pink-500/25 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-1/4 left-1/3 w-80 h-80 bg-rose-400/25 rounded-full blur-3xl animate-pulse"></div>
       </div>
 
-      <div className={`relative w-full max-w-md bg-amber-900/90 dark:bg-amber-950/95 border-2 ${error ? 'border-rose-500 animate-shake' : isSuccess ? 'border-emerald-400 scale-105' : 'border-amber-400/40'} rounded-3xl p-6 sm:p-8 shadow-2xl text-amber-100 backdrop-blur-md transition-all duration-300 flex flex-col items-center text-center`}>
-        
+      <div className={`relative w-full max-w-md bg-pink-900/90 dark:bg-pink-950/95 border-2 ${error ? 'border-rose-500 animate-shake' : isSuccess ? 'border-emerald-400 scale-105' : 'border-pink-400/40'} rounded-3xl p-6 sm:p-8 shadow-2xl text-pink-100 backdrop-blur-md transition-all duration-300 flex flex-col items-center text-center`}>
+
         {/* Top Lock Badge Icon */}
-        <div className={`w-20 h-20 rounded-full flex items-center justify-center mb-5 shadow-lg transition-transform duration-300 ${isSuccess ? 'bg-emerald-500 text-white animate-bounce' : error ? 'bg-rose-500 text-white' : 'bg-gradient-to-tr from-amber-400 via-yellow-300 to-amber-500 text-amber-950 yellow-glow'}`}>
+        <div className={`w-20 h-20 rounded-full flex items-center justify-center mb-5 shadow-lg transition-transform duration-300 ${isSuccess ? 'bg-emerald-500 text-white animate-bounce' : error ? 'bg-rose-500 text-white' : 'bg-gradient-to-tr from-pink-500 via-rose-400 to-pink-400 text-white pink-glow'}`}>
           {isSuccess ? (
             <CheckCircle2 className="w-10 h-10 animate-pulse" />
           ) : (
@@ -99,12 +99,12 @@ export default function PinLockScreen({ onUnlock }) {
         </div>
 
         {/* User requested Header Text */}
-        <h2 className="font-serif-heading text-2xl sm:text-3xl font-extrabold text-amber-100 tracking-wide mb-2 flex items-center gap-2 justify-center">
+        <h2 className="font-serif-heading text-2xl sm:text-3xl font-extrabold text-pink-100 tracking-wide mb-2 flex items-center gap-2 justify-center">
           <span>masukin tanggal jadian kita</span>
-          <Heart className="w-6 h-6 text-rose-400 fill-rose-400 animate-pulse inline-block" />
+          <Heart className="w-6 h-6 text-pink-300 fill-pink-400 animate-pulse inline-block" />
         </h2>
 
-        <p className="text-amber-200/80 text-xs sm:text-sm font-sans mb-6">
+        <p className="text-pink-200/85 text-xs sm:text-sm font-sans mb-6">
           Ketik 6 digit PIN untuk membuka pesan ulang tahun manis ini 💕
         </p>
 
@@ -115,18 +115,17 @@ export default function PinLockScreen({ onUnlock }) {
             return (
               <div
                 key={index}
-                className={`w-10 h-12 sm:w-12 sm:h-14 rounded-2xl border-2 flex items-center justify-center transition-all duration-200 ${
-                  isSuccess
-                    ? 'border-emerald-400 bg-emerald-500/20 text-emerald-300 scale-105'
-                    : error
+                className={`w-10 h-12 sm:w-12 sm:h-14 rounded-2xl border-2 flex items-center justify-center transition-all duration-200 ${isSuccess
+                  ? 'border-emerald-400 bg-emerald-500/20 text-emerald-300 scale-105'
+                  : error
                     ? 'border-rose-500 bg-rose-500/20 text-rose-300'
                     : isFilled
-                    ? 'border-amber-300 bg-amber-400 text-amber-950 scale-105 shadow-md shadow-amber-400/30'
-                    : 'border-amber-700/60 bg-amber-950/50 text-amber-500/30'
-                }`}
+                      ? 'border-pink-300 bg-pink-400 text-white scale-105 shadow-md shadow-pink-400/30'
+                      : 'border-pink-700/60 bg-pink-950/50 text-pink-400/30'
+                  }`}
               >
                 {isFilled ? (
-                  <Heart className="w-5 h-5 sm:w-6 sm:h-6 fill-amber-950 text-amber-950 animate-pop" />
+                  <Heart className="w-5 h-5 sm:w-6 sm:h-6 fill-white text-white animate-pop" />
                 ) : (
                   <span className="text-sm font-semibold opacity-30">•</span>
                 )}
@@ -149,7 +148,7 @@ export default function PinLockScreen({ onUnlock }) {
             <button
               key={num}
               onClick={() => handleKeyPress(num.toString())}
-              className="h-13 sm:h-15 rounded-2xl bg-amber-900/60 hover:bg-amber-400 hover:text-amber-950 active:scale-95 border border-amber-700/50 hover:border-amber-300 font-bold text-xl text-amber-100 transition-all duration-150 flex items-center justify-center shadow-sm"
+              className="h-13 sm:h-15 rounded-2xl bg-pink-800/60 hover:bg-pink-500 hover:text-white active:scale-95 border border-pink-600/50 hover:border-pink-300 font-bold text-xl text-pink-100 transition-all duration-150 flex items-center justify-center shadow-sm"
             >
               {num}
             </button>
@@ -158,21 +157,21 @@ export default function PinLockScreen({ onUnlock }) {
           {/* Bottom row: Clear / 0 / Delete */}
           <button
             onClick={handleClear}
-            className="h-13 sm:h-15 rounded-2xl bg-amber-950/40 hover:bg-rose-900/40 active:scale-95 border border-amber-800/40 text-xs font-semibold text-amber-300/80 hover:text-rose-200 transition-all flex items-center justify-center"
+            className="h-13 sm:h-15 rounded-2xl bg-pink-950/50 hover:bg-rose-900/50 active:scale-95 border border-pink-800/40 text-xs font-semibold text-pink-200/80 hover:text-rose-100 transition-all flex items-center justify-center"
           >
             Clear
           </button>
 
           <button
             onClick={() => handleKeyPress('0')}
-            className="h-13 sm:h-15 rounded-2xl bg-amber-900/60 hover:bg-amber-400 hover:text-amber-950 active:scale-95 border border-amber-700/50 hover:border-amber-300 font-bold text-xl text-amber-100 transition-all duration-150 flex items-center justify-center shadow-sm"
+            className="h-13 sm:h-15 rounded-2xl bg-pink-800/60 hover:bg-pink-500 hover:text-white active:scale-95 border border-pink-600/50 hover:border-pink-300 font-bold text-xl text-pink-100 transition-all duration-150 flex items-center justify-center shadow-sm"
           >
             0
           </button>
 
           <button
             onClick={handleDelete}
-            className="h-13 sm:h-15 rounded-2xl bg-amber-950/40 hover:bg-amber-800/60 active:scale-95 border border-amber-800/40 text-amber-300 hover:text-amber-100 transition-all flex items-center justify-center"
+            className="h-13 sm:h-15 rounded-2xl bg-pink-950/50 hover:bg-pink-800/60 active:scale-95 border border-pink-800/40 text-pink-300 hover:text-pink-100 transition-all flex items-center justify-center"
             title="Hapus Digit"
           >
             <Delete className="w-5 h-5 sm:w-6 sm:h-6" />
@@ -183,15 +182,15 @@ export default function PinLockScreen({ onUnlock }) {
         <div className="mt-2">
           <button
             onClick={() => setShowHint(!showHint)}
-            className="text-xs text-amber-300/80 hover:text-amber-200 underline decoration-dotted underline-offset-4 flex items-center gap-1.5 mx-auto transition-colors"
+            className="text-xs text-pink-300/80 hover:text-pink-200 underline decoration-dotted underline-offset-4 flex items-center gap-1.5 mx-auto transition-colors"
           >
-            <HelpCircle className="w-3.5 h-3.5 text-amber-400" />
+            <HelpCircle className="w-3.5 h-3.5 text-pink-400" />
             <span>{showHint ? 'Sembunyikan petunjuk' : 'Lupa tanggalnya? Lihat petunjuk 💡'}</span>
           </button>
 
           {showHint && (
-            <div className="mt-2 text-xs text-amber-200 bg-amber-950/80 border border-amber-600/40 px-3 py-1.5 rounded-xl animate-fadeIn font-mono">
-              Petunjuk: <span className="font-bold text-amber-400">10 Mei 2023 (100523)</span>
+            <div className="mt-2 text-xs text-pink-200 bg-pink-950/80 border border-pink-600/40 px-3 py-1.5 rounded-xl animate-fadeIn font-mono">
+              Petunjuk: <span className="font-bold text-pink-300">4 September 2026</span>
             </div>
           )}
         </div>

@@ -50,7 +50,7 @@ export default function Slide08FinalMessage({ partnerName, senderName, onRestart
           </div>
 
           <div className="text-xs font-bold text-pink-900 dark:text-pink-200 uppercase tracking-widest">
-            Dari: <span className="text-pink-950 dark:text-pink-50 text-sm font-extrabold">{senderName || 'Pasanganmu'}</span>
+            Dari: <span className="text-pink-950 dark:text-pink-50 text-sm font-extrabold">{senderName && senderName !== 'Pasanganmu' ? senderName : 'endollllmuuu'}</span>
           </div>
         </div>
       </div>

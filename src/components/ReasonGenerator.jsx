@@ -7,13 +7,13 @@ export default function ReasonGenerator({ partnerName }) {
   const displayName = partnerName && partnerName !== 'Sayangku' ? partnerName : 'Icut';
 
   const reasons = [
-    `Pertemuan kita di himpunan Atma Jaya ternyata jadi awal cerita terbaik dalam hidupku ✨💖`,
-    `Jogja selalu terasa jauh lebih hangat dan istimewa setiap kali ada kamu, ${displayName} 🌸`,
-    `Senyum dan tawa manismu selalu sukses bikin capek kuliah dan rapat himpunan langsung hilang 😊🎉`,
-    `Kamu selalu sabar, perhatian, dan jadi tempat pulang paling nyaman di tengah sibuknya Jogja 💕`,
-    `Dengan adanya kamu di sisiku, kuliah di Jogja rasanya jauh lebih semangat dan penuh warna 💖`,
-    `Dari sekadar ketemu di himpunan Atma Jaya, sekarang malah jadi orang yang paling aku sayang 🥺❤️`,
-    `Setiap momen sederhana bareng kamu—dari makan bareng sampai keliling Jogja—selalu bikin kangen ✨🌸`,
+    `FIRST IMPRESSIOONNN MELIHAT ICUT DI INSTGRAM DAN TIKTOK`,
+    `Kamu tuhh orangnya nyaman di ajak ngomong dannn asikkkk`,
+    `Suaramuuu yanggg menggemaskannnn buattt hatiku bergemetarrr cihuy`,
+    `Sifattt keibuan yang selalu sabar menghadapi aku yang keras kepalaa ini`,
+    `Dengan adanya kamu, aku menjadi ada motivasi untuk jadi lebih baik lagiiiii (aseek)`,
+    `Bibir yang lembutttt membuatttkuuu bhapppppppppp`,
+    `Kamu itu selalu memperhatikan hal-hal kecil dari aku yang jarang disadari orang lain`,
     `Terima kasih sudah hadir dan selalu ada buat aku, ${displayName}. Tetap bahagia terus ya! 💖🎂`
   ];
 

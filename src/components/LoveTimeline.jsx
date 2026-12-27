@@ -5,27 +5,27 @@ export default function LoveTimeline({ partnerName }) {
   const milestones = [
     {
       icon: '✨',
-      title: 'Awal pas nembak 10-05-23',
+      title: 'Awal ketemu bulan mei',
       date: 'Momen Berharga',
-      description: 'Saat pertama kali mengenalmu dan menyadari betapa lucunya gemonya senyumanmu.'
+      description: 'Pada bulan itu aku pertama kalinya melihat dan bicara dengan seorang keripiktempeenak yang ternyata imut, lucu dan menggemaskan'
     },
     {
       icon: '☕',
-      title: 'Kencan Pertama yang Berkesan',
+      title: 'Kencan Pertama yang Josjis',
       date: 'Kenangan Manis',
-      description: 'Makan di saliwa cuy.'
+      description: 'Ke Gereja bareng yang janjinya pagi jadinya malah sore salah siapa ya....'
     },
     {
       icon: '🌸',
-      title: 'Momen-Momen Latihan Bersamamu',
-      date: 'Setiap Latihan',
-      description: 'Setiap latihan basket dulu km lucu bgt '
+      title: 'Momen-Momen menjelajahi jogja bersamamu',
+      date: 'Setiap Waktu',
+      description: ''
     },
     {
       icon: '🎂',
       title: 'Ulang Tahun Hari Ini!',
       date: 'Hari Spesial',
-      description: `Merayakan hari kelahiranmu dengan penuh rasa syukur dan cinta untuk ${partnerName || 'kamu'}.`
+      description: `Hari ini adalah hari yang spesial karena pertama kalinya aku merayakan hari ulang tahun putri selebak yang menggemaskan.`
     }
   ];
 

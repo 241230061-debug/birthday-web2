@@ -21,13 +21,13 @@ export default function EnvelopeLetter({ partnerName, letterContent, senderName 
 
   const defaultLetter = `Untuk kamu, kesayanganku yang paling spesial... 🌸
 
-Selamat ulang tahun ya! Di hari yang sangat istimewa ini, amek hanya ingin mengucapkan betapa bersyukurnya amek memiliki vapuy dalam hidup akuh. 
+Selamat ulang tahun ya! Di hari yang sangat istimewa ini, aku hanya ingin mengucapkan betapa bersyukurnya aku memiliki icuttt dalam hidup acuh. 
 
-Setiap tawa, setiap momen sederhana, dan setiap cerita yang kita lewati bersama selalu terasa sangat berharga. vavuy adalah alasan di balik senyum nabil dan orang yang selalu berhasil menghangatkan hari quuu di saat apapun.
+Setiap tawa, setiap momen sederhana, dan setiap cerita yang kita lewati bersama selalu terasa sangat berharga. icuttt adalah alasan di balik senyum endolll dan orang yang selalu berhasil menghangatkan hari quuu di saat apapun.
 
 Semoga di usiamu yang baru ini, kamu semakin bahagia, selalu dikelilingi oleh hal-hal baik, dan meraih semua impian besar yang kamu cita-citakan. Janji ya, untuk selalu bahagia dan menjaga dirimu dengan baik?
 
-Aku akan selalu ada di sini, menemani setiap langkah dan menjadi pendukung nomor satumu.
+Aku akan selalu ada di sini, menemani setiap langkah dan menjadi pendukung nomor satumu. Tuhan Yesus selalu Memberkatimu sayanggg
 
 Sekali lagi, Happy Birthday Sayang! I love you so much. 💖✨`;
 

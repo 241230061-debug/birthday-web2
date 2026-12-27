@@ -10,7 +10,7 @@ export default function MysteryGifts({ partnerName }) {
     {
       id: 1,
       title: 'COMING SOON! 🎁✨',
-      description: 'Sabar ya sayang, kado spesial ini lagi disiapin khusus buat kamu! Dijamin bikin senyum lebar 💖',
+      description: 'Sabar ya sayang, kado spesial ini lagi disiapin khusus buat kamu! Ditunggu di Jogja ya!! dijamin bikin penasaraan 💖',
       code: 'SOON — Stay Excited!! 😍',
       color: 'from-pink-400 to-rose-300'
     }
